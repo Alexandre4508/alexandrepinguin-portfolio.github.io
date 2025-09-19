@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Alexandre Pinguin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <span class="logo-text">Portfolio Web</span>
+            </div>
+            <button class="mobile-toggle" id="mobileToggle">☰</button>
+        </div>
+        <div class="sidebar-menu">
+            <a href="#accueil" class="nav-link active" data-section="accueil">
+                <span class="nav-text">Accueil</span>
+            </a>
+            <a href="#profil" class="nav-link" data-section="profil">
+                <span class="nav-text">Profil</span>
+            </a>
+            <a href="#parcours" class="nav-link" data-section="parcours">
+                <span class="nav-text">Parcours</span>
+            </a>
+            <a href="#projets" class="nav-link" data-section="projets">
+                <span class="nav-text">Projets/Expériences</span>
+            </a>
+            <a href="#contact" class="nav-link" data-section="contact">
+                <span class="nav-text">Contact</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Section Accueil -->
+        <section id="accueil" class="section active">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Bonjour je suis Alexandre . </h1>
+                    <div class="hero-subtitle">
+                        <p>Bienvenue sur mon portfolio. Découvrez mes compétences en cybersécurité, administration réseaux, et télécommunications.</p>
+                        <p>Sur cette page web vous en saurez un peut plus sur mon parcours et sur moi également, bonne lecture. </p>
+                    </div>
+                    <div class="hero-cta">
+                        <button class="btn btn--primary" onclick="navigateToSection('profil')">Découvrir mon profil</button>
+                        <button class="btn btn--outline" onclick="navigateToSection('contact')">Me contacter</button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="cyber-graphic">
+                     <div class="security-icon">
+            <img src="IMAGE/IMG_100522.JPG" alt="Icone Sécurité" style="width: 180px; height: 180px;">
+        </div>
+        <div class="network-lines"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Profil -->
+        <section id="profil" class="section">
+            <div class="section-header">
+                <h2>Mes Compétences</h2>
+                <p>Expertise technique en cybersécurité et infrastructure réseau</p>
+            </div>
+            <div class="cv-download-section">
+<a href="assets/cv/cv_portfolio.pdf" download="CV-Alexandre.pdf" class="btn btn-primary cv-download-btn">
+    Télécharger mon CV
+</a>
+
+
+</script>
+
+</script>
+
+            </div>
+            <div class="competences-grid">
+                <div class="competence-card">
+                    <h3>Analyse de Vulnérabilités</h3>
+                    <p>Tests de pénétration, audit de sécurité, identification des failles systèmes et réseaux</p>
+                    <div class="card-icon">🔍</div>
+                </div>
+                <div class="competence-card">
+                    <h3>Administration Réseaux</h3>
+                    <p>Configuration routeurs/switchs, VLAN, protocoles TCP/IP, surveillance infrastructure</p>
+                    <div class="card-icon">🌐</div>
+                </div>
+                <div class="competence-card">
+                    <h3>Sécurité des Systèmes</h3>
+                    <p>Durcissement serveurs, gestion des accès, politiques de sécurité, incident response</p>
+                    <div class="card-icon">🛡️</div>
+                </div>
+                <div class="competence-card">
+                    <h3>Développement Sécurisé</h3>
+                    <p>Code review, sécurisation applications web, intégration DevSecOps</p>
+                    <div class="card-icon">💻</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Parcours -->
+        <section id="parcours" class="section">
+            <div class="section-header">
+                <h2>Mon Parcours</h2>
+                <p>Formations, diplômes et certifications</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2025-2026</div>
+                    <div class="timeline-content">
+                        <h3>Deuxième année But Réseaux et télécommunications</h3>
+                        <h4>IUT De la Réunion (Saint-Pierre)</h4>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2024</div>
+                    <div class="timeline-content">
+                        <h3>Attestation de suivi ANSSI</h3>
+                        <h4>IUT De la Réunion (Saint-Pierre)</h4>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2024</div>
+                    <div class="timeline-content">
+                        <h3>Bac Science Technologique Laboratoire</h3>
+                        <h4>Lycée Général et technologique Antoine Roussin(Saint-Louis)</h4>
+                        <p>Mention Assez Bien</p>
+                    </div>
+
+                      </div>
+                 <div class="timeline-item">
+                    <div class="timeline-date">2024</div>
+                    <div class="timeline-content">
+                        <h3> Certification Pix</h3>
+                        <h4>Lycée Général et technologique Antoine Roussin (Saint-Louis) </h4>
+                        <p></p>
+                    </div>
+                </div>
+                 <div class="timeline-item">
+                    <div class="timeline-date">2020</div>
+                    <div class="timeline-content">
+                        <h3>Brevet Des Collèges</h3>
+                        <h4>Collège Jean Lafosse (Saint-Louis) </h4>
+                        <p>Mention Bien</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Projets -->
+        <section id="projets" class="section">
+            <div class="section-header">
+                <h2>Projets & Expériences</h2>
+                <p>Mes réalisations par domaine d'expertise</p>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">Tous</button>
+                <button class="filter-btn" data-category="cybersecurite">Cybersécurité</button>
+                <button class="filter-btn" data-category="reseaux">Réseaux</button>
+                <button class="filter-btn" data-category="programmation">Programmation</button>
+                <button class="filter-btn" data-category="telecommunications">Télécommunications</button>
+            </div>
+            <div class="projets-grid">
+                <div class="projet-card" data-category="cybersecurite">
+                    <div class="projet-image">
+        <img src="IMAGE/SAE101.png" alt="Projet Cybersécuriter" class="projet-img">
+                    </div>
+                    <div class="projet-content">
+                        <h3>Projet de sensibilisation à la cybersécurité</h3>
+                        <p>Sensibiliser le public aux bonnes pratiques de sécurité.
+
+                          Ce projet a viser à éduquer et 
+                          sensibiliser les utilisateurs aux menaces de cybersécurité actuelles et aux mesures préventives essentielles pour 
+                           protéger leurs données personnelles et professionnelles.</p>
+                        <div class="projet-category">Cybersécurité</div>
+                    </div>
+
+                </div>
+                <div class="projet-card" data-category="Réseaux">
+                    <div class="projet-image">
+        <img src="IMAGE/SAE204.png" alt="Projet Résaux" class="projet-img">
+                    </div>
+                    <div class="projet-content">
+                        <h3>Construire un réseau informatique pour une petite structure</h3>
+                        <p>Ce projet consiste à déployer un réseau informatique sécurisé pour une petite entreprise immobilière, incluant des VLANs, une DMZ, des services réseau (HTTP, FTP, DHCP, SSH), un pare-feu pfSense et un accès Internet.</p>
+                        <div class="projet-category">Réseaux</div>
+                    </div>
+
+                   </div>
+                <div class="projet-card" data-category="reseaux">
+                    <div class="projet-image">
+        <img src="IMAGE/SAEWEB.png" alt="Projet Résaux" class="projet-img">
+                            </div>
+
+                    <div class="projet-content">
+                        <h3>Supervision des performances réseau</h3>
+                        <p>Le projet consiste à mettre en place une console de supervision permettant de surveiller l'état des équipements réseau, avoir un historique des pannes sur les deux derniers mois et envoyer des alertes en cas de panne prolongée.</p>
+                        <div class="projet-category">Réseaux</div>
+                    </div>
+
+                </div>
+                <div class="projet-card" data-category="Cybersécurité">
+                    <div class="projet-image">
+        <img src="IMAGE/Capture d'écran 2025-09-19 214504.png" alt="Cybersécuriter" class="projet-img"> </div>
+                    </div>
+                    <div class="projet-content">
+                        <h3>Exploration de solutions de chiffrement sous Linux : Gocryptfs et LUKS</h3>
+                        <p>Ce projet explore et compare deux méthodes de chiffrement sous Linux, Gocryptfs et LUKS, en examinant leurs avantages, inconvénients, cas d'utilisation, et performances.</p>
+                        <div class="projet-category">Cybersécurité</div>
+                    </div>
+                </div>
+                <div class="projet-card" data-category="Réseaux">
+                    <div class="projet-image">
+        <img src="IMAGE/SAE201.png" alt="Réseaux" class="projet-img"> </div>
+                    </div>
+                    <div class="projet-content">
+                        <h3>Mise en place d’une infrastructure réseau d’entreprise</h3>
+                        <p>L’entreprise concernée par ce projet vient de déménager dans de nouveaux locaux. Elle possède deux sites :
+Site 1 ( le siège de l’entreprise )
+Site 2 ( une succursale )
+Le projet se concentre exclusivement sur l’implémentation complète de l’infrastructure réseau du siège (Site 1). Il s'agit de concevoir une architecture réseau performante, segmentée et sécurisée.</p>
+                        <div class="projet-category">Réseaux</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="section">
+            <div class="section-header">
+                <h2>Contact</h2>
+                <p>Contactez-moi pour éventuellement collaborer</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Informations de contact</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>alexpinguin450@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Localisation</h4>
+                            <p>Saint-Louis</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💼</div>
+                        <div class="contact-details">
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/alexandre-pinguin-071b4531a" target="_blank">Voir mon profil</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-actions">
+                    <button class="btn btn--primary english-btn" onclick="switchToEnglish()">
+                        🌐 English Version
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
